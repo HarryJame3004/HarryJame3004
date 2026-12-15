@@ -33,6 +33,8 @@ building TBK Intelligence, Kernova and Tịn Géz
 
 `C` · `Rust` · `TypeScript` · `Python` · `Linux` · `QEMU` · `Neovim` · `Git` · `Tauri`
 
+> The animated profile assets are self-contained SVG files. See [docs/PROFILE.md](docs/PROFILE.md) for the maintenance checklist.
+
 <div align="center">
 
 <img src="assets/city.svg" alt="Isometric contribution city" width="100%">
