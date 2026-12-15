@@ -1,40 +1,42 @@
+<div align="center">
+
+<img src="assets/hero.svg" alt="Trần Ngoc Minh Khôi — Matrix terminal with 3D orbit" width="100%">
+
+**Trần Ngoc Minh Khôi** · Electrical & Computer Engineering @ VGU
+
+Systems programming · Linux · AI agents · 3D/WebGL · DIY hardware & robotics
+
+</div>
+
 ```console
 $ whoami
-Trần Ngọc Minh Khôi — @HarryJame3004
+Trần Ngoc Minh Khôi — @HarryJame3004
 Electrical & Computer Engineering @ VGU
 
 $ cat interests.txt
-systems programming · linux · computer architecture
+systems programming · linux · computer architecture · ai agents · 3d graphics
 
 $ cat currently.txt
-building TBK Core — remote control + AI doctor for your computer
+building TBK Intelligence, Kernova and Tịn Géz
 ```
 
-### stack
-
-![C](https://img.shields.io/badge/C-0d1117?style=flat-square&logo=c&logoColor=7ee787)
-![Rust](https://img.shields.io/badge/Rust-0d1117?style=flat-square&logo=rust&logoColor=7ee787)
-![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=7ee787)
-![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=7ee787)
-![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=7ee787)
-![QEMU](https://img.shields.io/badge/QEMU-0d1117?style=flat-square&logo=qemu&logoColor=7ee787)
-![Neovim](https://img.shields.io/badge/Neovim-0d1117?style=flat-square&logo=neovim&logoColor=7ee787)
-![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=7ee787)
-![Tauri](https://img.shields.io/badge/Tauri-0d1117?style=flat-square&logo=tauri&logoColor=7ee787)
-
-### featured projects
+### Featured missions
 
 | Project | What it is |
 | ------- | ---------- |
-| **[TBK Core](https://kernova.click)** | Remote control + AI doctor for your computer — Linux, Windows, Android |
-| **[KERNOVA-Downloads](https://github.com/HarryJame3004/KERNOVA-Downloads)** | Public binary distribution for KERNOVA releases |
-| **[acs-ai-orchestrator](https://github.com/HarryJame3004/acs-ai-orchestrator)** | Autonomous multi-agent coding & guardian platform |
-| **[tbk-dashboard](https://github.com/HarryJame3004/tbk-dashboard)** | TBK Intelligence dashboard |
+| **[Kernova](https://kernova.click)** | TBK Core — AI assistant and tools ecosystem for study, work and remote computer control |
+| **TBK Intelligence** | Multi-agent AI company system: code, test, review and GitHub management in layers |
+| **[Tịn Géz](https://ghe.recevtno.site)** | VGU students conveniently buying and delivering food, laundry and parcels to dorm rooms |
+| **[Cờ Tỷ Phú Việt Nam](https://kernova.click)** | Online Vietnamese Monopoly-style board game with 3D dice, hosted by Bác sĩ Tú |
 
-### stats
+### Core stack
 
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=HarryJame3004&show_icons=true&theme=transparent&title_color=7ee787&text_color=c9d1d9&icon_color=7ee787&bg_color=0d1117&hide_border=true)](https://github.com/HarryJame3004)
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HarryJame3004&layout=compact&theme=transparent&title_color=7ee787&text_color=c9d1d9&bg_color=0d1117&hide_border=true)](https://github.com/HarryJame3004)
+`C` · `Rust` · `TypeScript` · `Python` · `Linux` · `QEMU` · `Neovim` · `Git` · `Tauri`
 
----
-TBK Core — https://kernova.click
+<div align="center">
+
+<img src="assets/city.svg" alt="Isometric contribution city" width="100%">
+
+`$ whoami → builder, breaker, learner.`
+
+</div>
